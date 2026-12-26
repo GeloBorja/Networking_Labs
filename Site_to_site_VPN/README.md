@@ -1,4 +1,4 @@
-## Site to Site VPN Lab Practice on Packet Tracer
+## Site to Site VPN Lab Practice on GNS3
 This is my first time learning and implementing a site to site VPN between 3 branch LANs. My goal to provide a secure connection between the sites without a dedicated company owned private connection. 
 
 <p align = "center">
@@ -15,7 +15,7 @@ This is my first time learning and implementing a site to site VPN between 3 bra
   ### B. WAN addressing
   | Connection | Network | First router | second router |
   |---|---|---|---|
-  | HQ to ISP| 10.0.0.0/30 | HQ: 10.0.0.1 | ISP: 10.0.0.2 |
+  | HQ | 10.0.0.0/30 | HQ: 10.0.0.1 | ISP: 10.0.0.2 |
   | Cebu | 10.0.0.4/30 | Cebu: 10.0.0.5 | ISP: 10.0.0.6 |
   | Davao | 10.0.0.8/30 | Davao: 10.0.0.9 | ISP: 10.0.0.10 |
   
